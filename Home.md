@@ -1,5 +1,2 @@
-Welcome to the BillboardX wiki!
-
-It's a fairly new wannabe Web Application.
-
-Follow us, to stay up to date!
+Tere tulemast BillboardX viki lehele!
+## Etapp 1
