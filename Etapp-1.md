@@ -10,4 +10,6 @@ BillboardX on veebirakendus, mis kujutab endas foorumit/teadetetahvlit.
 5. Otsing (sh filtrite kasutamine)
 6. Postituste sorteerimine
 
+### Vaated
+
 
