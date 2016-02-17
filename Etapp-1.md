@@ -17,7 +17,7 @@ BillboardX on veebirakendus, mis kujutab endas foorumit/teadetetahvlit.
 ![](https://github.com/PXCode/BillboardX/blob/master/prototype_images/registreerumine.jpg)
 * Sisenenud kasutaja saab lisaks foorumis liikumisele ja postituste lugemisele neid ka sinna ise lisada ning soovi korral ka olemasolevaid postitusi hinnata ja kommenteerida.
 ![](https://github.com/PXCode/BillboardX/blob/master/prototype_images/postitus_sisu.jpg)
-* Eraldi on lehel on olemas ka foorumi reeglite ja üldise korra reeglistik, mida iga kasutaja peab järgima. Sarnases stiilis on ka foorumi info ja KKK lehed.
+* Eraldi on lehel olemas ka foorumi reeglite ja üldise korra reeglistik, mida iga kasutaja peab järgima. Sarnases stiilis on ka foorumi info ja KKK lehed.
 ![](https://github.com/PXCode/BillboardX/blob/master/prototype_images/reeglid.jpg)
 * Lisaks on igal kasutajal võimalik ühendust võtta ka foorumi loojatega. Selleks on olemas spetsiaalne ankeet.
 ![](https://github.com/PXCode/BillboardX/blob/master/prototype_images/kontakt.jpg)
