@@ -2,7 +2,7 @@
 [Projektiplaan](https://github.com/PXCode/BillboardX/wiki/Projektiplaan)
 
 ### Testkeskkonna üles seadmine
-[Keskkond](infoorum.cs.ut.ee)
+[Keskkond](http://infoorum.cs.ut.ee)
 
 ### Side andmebaasiga
 
