@@ -1,6 +1,6 @@
 ## Tere tulemast BillboardX viki lehele!
 ### Projektiplaan
-[Projektiplaan](https://github.com/PXCode/BillboardX/wiki/Etapp-1)
+[Projektiplaan](https://github.com/PXCode/BillboardX/wiki/Projektiplaan)
 ### Etapp 1
 [Prototüüp](https://github.com/PXCode/BillboardX/wiki/Etapp-1)
 ### Etapp 2
