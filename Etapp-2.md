@@ -4,7 +4,8 @@
 ### Testkeskkonna üles seadmine
 [Keskkond](http://infoorum.cs.ut.ee/index.php)
 
-### Side andmebaasiga
+### Lühikokkuvõte  
+
 
 ### Esitamisele antud võtted
 1.1 Andmete salvestamine andmebaasi  
