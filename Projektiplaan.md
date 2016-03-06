@@ -5,10 +5,10 @@ PHP/SQL, jQuery/AJAX, Bootstrap, CSS, HTML.
 **Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad?**  
 Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele.  
 **Üldine jaotus:**  
-Andmebaas  
-Testimine  
-Kujundus  
-Lehe funktsionaalsus.  
+* Andmebaas  
+* Testimine  
+* Kujundus  
+* Lehe funktsionaalsus.  
 **Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike  võrdselt? Kuidas jaotate ülesandeid?**  
 Jaotame võrdselt vastavalt vajadusele ja oskustele.  
 Tabel ja võtetenimekiri(sinna võiks nime kirjutada, kes mida ette võtab)  
