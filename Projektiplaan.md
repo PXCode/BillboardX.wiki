@@ -36,7 +36,7 @@ Esialgne võtete tähtaegade plaan.
 |  2  | 1.8  Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)| 1+0,4 |      |
 |  2  | 1.9 CDN|   1+0,4   |      |
 |  2  | 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)| 3+1,2 |      |
-|  3  | 1.1 andmete salvestamine andmebaasi| 1+0,4 |      |
+|  2  | 1.1 andmete salvestamine andmebaasi| 1+0,4 |      |
 |  2  | SUM| 20+2,8|      |
 |  3  | 3.1 ID kaardiga autentimine| 6+1,2 |      |
 |  3  | 1.4 javascripti funktsioonid| 1+0,2 |      |
