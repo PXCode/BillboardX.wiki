@@ -31,20 +31,20 @@ Esialgne võtete tähtaegade plaan.
 |  1  |2.10 Prototüüp|   3   |      |
 |  1  | SUM|   4   |      |
 |  2  | 3.6 Projektiplaan|   6   |      |
-|  2  | 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) | 3+1,2 |      |
 |  2  | 1.2 Andmebaasi andmete esitamine| 1+0,4 |      |
 |  2  | 3.5 Testkeskkonna üles seadmine |   6   |      |
 |  2  | 1.8  Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)| 1+0,4 |      |
 |  2  | 1.9 CDN|   1+0,4   |      |
 |  2  | 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)| 3+1,2 |      |
-|  2  | SUM| 21+1,6|      |
+|  2  | SUM| 19+2,4|      |
 |  3  | 3.1 ID kaardiga autentimine| 6+1,2 |      |
 |  3  | 1.1 andmete salvestamine andmebaasi| 1+0,2 |      |
 |  3  | 1.4 javascripti funktsioonid| 1+0,2 |      |
 |  3  | 1.5 leheosade hilisem laadimine| 1+0,2 |      |
 |  3  | 1.6 interaktiivne info/abi| 1+0,2 |      |
 |  3  | 2.1 andmete surumine| 3+0,6 |      |
-|  3  | SUM| 13+2,6|      |
+|  3  | 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) | 3+0,6 |      |
+|  3  | SUM| 16+3,2|      |
 |  4  | 2.8 Mitmekeelne kasutajaliides|   3   |      |
 |  4  | 1.7 AJAX viited|   1   |      |
 |  4  | 2.4 AJAX kasutamine|   3   |      |
