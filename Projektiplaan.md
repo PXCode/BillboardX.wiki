@@ -11,8 +11,7 @@ Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele ja oskustele.
 * Lehe funktsionaalsus.
 
 **Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike  võrdselt? Kuidas jaotate ülesandeid?**  
-Jaotame võrdselt vastavalt vajadusele ja oskustele.  
-vt. tabel ja võtetenimekiri. 
+Jaotame võrdselt vastavalt vajadusele ja oskustele (vt. tabel ja võtetenimekiri) 
 **Kes on projekti juht? Või eksperimenteerite ilma juhita?**  
 Eksperimenteerime ilma juhita.  
 **Palju aega keegi saab panustada projekti?**  
