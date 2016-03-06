@@ -7,3 +7,5 @@
 ### Side andmebaasiga
 
 ### Esitamisele antud võtted
+1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  
+2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
