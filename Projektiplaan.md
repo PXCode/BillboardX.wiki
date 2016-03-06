@@ -3,7 +3,7 @@
 **Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?** 
 PHP/SQL, jQuery/AJAX, Bootstrap, CSS, HTML.  
 **Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad?**  
-Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele.  
+Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele ja oskustele.  
 **Üldine jaotus:**  
 * Andmebaas  
 * Testimine  
@@ -12,11 +12,11 @@ Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele.
 
 **Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike  võrdselt? Kuidas jaotate ülesandeid?**  
 Jaotame võrdselt vastavalt vajadusele ja oskustele.  
-Tabel ja võtetenimekiri(sinna võiks nime kirjutada, kes mida ette võtab)  
+vt. tabel ja võtetenimekiri. 
 **Kes on projekti juht? Või eksperimenteerite ilma juhita?**  
- Eksperimenteerime ilma juhita.  
+Eksperimenteerime ilma juhita.  
 **Palju aega keegi saab panustada projekti?**  
-Dünaamiliselt  
+Panustame nii palju kui võimalik ja vajalikuks peame.  
 **Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**  
 Ei oska ette hinnata, kuid arvestame võimaliku ajagraafiku muutumisega.  
 **Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?**  
