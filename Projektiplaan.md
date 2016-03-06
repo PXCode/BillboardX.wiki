@@ -9,6 +9,7 @@ Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele.
 * Testimine  
 * Kujundus  
 * Lehe funktsionaalsus.
+
 **Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike  võrdselt? Kuidas jaotate ülesandeid?**  
 Jaotame võrdselt vastavalt vajadusele ja oskustele.  
 Tabel ja võtetenimekiri(sinna võiks nime kirjutada, kes mida ette võtab)  
