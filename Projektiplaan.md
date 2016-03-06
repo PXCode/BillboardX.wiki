@@ -14,7 +14,7 @@ Dünaamiline meeskond, kus rollid muutuvad vastavalt vajadusele.
 Jaotame võrdselt vastavalt vajadusele ja oskustele.  
 Tabel ja võtetenimekiri(sinna võiks nime kirjutada, kes mida ette võtab)  
 **Kes on projekti juht? Või eksperimenteerite ilma juhita? **  
-Eksperimenteerime ilma juhita.  
+ Eksperimenteerime ilma juhita.  
 **Palju aega keegi saab panustada projekti? **  
 Dünaamiliselt  
 **Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**  
