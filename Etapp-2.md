@@ -6,4 +6,4 @@
 
 ### Side andmebaasiga
 
-### Ja muu
+### Esitamisele antud võtted
