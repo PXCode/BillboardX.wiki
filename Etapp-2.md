@@ -16,4 +16,4 @@ Hetkel töötab Infoorumisse registreerimise süsteem, kus hüperlingile "Regist
 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)  
 3.6 Projektiplaan (tähtajaline, 2. etapp)
 2.4 AJAX kasutamine
-<p>_Meldinud kasutaja saab postitada andmebaasi AJAX-ga, peale postitamist taaslaetakse vastava kategooria(kuhu postitati) sisu(sammuti AJAX-ga)_</p>
+<br><i>Meldinud kasutaja saab postitada andmebaasi AJAX-ga, peale postitamist taaslaetakse vastava kategooria(kuhu postitati) sisu(sammuti AJAX-ga)_</i>
