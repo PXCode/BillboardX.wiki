@@ -10,7 +10,8 @@ Hetkel töötab Infoorumisse registreerimise süsteem, kus hüperlingile "Regist
 ### Esitamisele antud võtted
 1.1 Andmete salvestamine andmebaasi  
 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
-1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili   
+1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili  
+2.4 AJAX kasutamine 
 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)  
 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)  
 3.6 Projektiplaan (tähtajaline, 2. etapp)  
