@@ -5,7 +5,7 @@
 [Keskkond](http://infoorum.cs.ut.ee/index.php)
 
 ### Lühikokkuvõte  
-
+Hetkel töötab Infoorumisse registreerimise süsteem, kus hüperlingile "Registreeru" vajutades avaneb võimalus ennast kasutajaks registreerida. Õnnestunud katse järel peab kasutaja ise liikuma tagasi Infoorumi kodulehele, et sealt ennast äsjaloodud kasutajaga meldida. Meldinud kasutaja saab Infoorumisse ise postitusi postitada. Selleks avaneb eraldi väike aken. Kasutaja saab endaloodud postitusi ka kustutada.
 
 ### Esitamisele antud võtted
 1.1 Andmete salvestamine andmebaasi  
