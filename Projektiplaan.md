@@ -58,4 +58,4 @@ Esialgne võtete tähtaegade plaan.
 |  6  | 3.3 Automaattestid (tähtajaline, 6. etapp)|   6   |      |
 |  6  | 3.4 Jõudlustestid (tähtajaline, 6. etapp)|   6   |      |
 |  6  | SUM|  18   |      |
-|  ALL| SUM|69+58+x|      |
+|  ALL| SUM|73,8 + 5,8 + 58?|      |
