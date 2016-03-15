@@ -1,6 +1,6 @@
 
 
-1. Paroolid on krüptitud ja logimine ning registreerimine töötavad.  
+1. Paroolid on hashitud/soolatud ja logimine ning registreerimine töötavad.  
 2. Verification e-mail registreerimisel ja kasutaja aktiveerimiseks
 
 
