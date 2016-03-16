@@ -7,4 +7,4 @@
 ### Esitamisele antud võtted
 * **1.4	Javascriptiga lehe muutmine**
 _Postitamise nupule klikkides tegib "pop-up" vorm. Peale postitamist ja ajax-requesti laetakse kogu kategooria, kuhu postitati, sisu uuesti._
-* **a**
+* **1.2 Andmebaasi andmete esitamine**  
