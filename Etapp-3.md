@@ -10,6 +10,7 @@
 _Veebilehe jaluses on näiteks statistika, mis kasutab andmebaasi loodud vaadet(v_statistika), milles kasutatakse omakorda JOIN ja COUNT-i._
 * **1.4	Javascriptiga lehe muutmine**
 _Postitamise nupule klikkides tegib "pop-up" vorm. Peale postitamist ja ajax-requesti laetakse kogu kategooria, kuhu postitati, sisu uuesti._
+* **1.5 Leheosade hilisem laadimine _jQuery-ga (load() funktsioon). Jalusesse laetakse php failist sisu alles peale ülejäänud lehe laadimist._
 * **2.3 Autentimine(Facebook)**  
 * **2.5 Veebilehel sisu esitamine kaardil** 
 _Kontaktide all on kasutatud google maps API-t_
