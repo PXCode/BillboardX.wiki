@@ -15,4 +15,4 @@ _Postitamise nupule klikkides tegib "pop-up" vorm. Peale postitamist ja ajax-req
 * **2.5 Veebilehel sisu esitamine kaardil** 
 _Kontaktide all on kasutatud google maps API-t_
 * **2.8 Mitmekeelne kasutajaliides**
-_keele valik salvestatakse küpsisesse, sõned erinevates keeltes asuvad XML-s _
+_keele valik salvestatakse küpsisesse, sõned erinevates keeltes asuvad XML-s_
