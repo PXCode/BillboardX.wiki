@@ -14,5 +14,6 @@ _Postitamise nupule klikkides tegib "pop-up" vorm. Peale postitamist ja ajax-req
 * **2.3 Autentimine(Facebook)**  
 * **2.5 Veebilehel sisu esitamine kaardil** 
 _Kontaktide all on kasutatud google maps API-t_
+* **2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)**
 * **2.8 Mitmekeelne kasutajaliides**
 _keele valik salvestatakse küpsisesse, sõned erinevates keeltes asuvad XML-s_
