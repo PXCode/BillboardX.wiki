@@ -17,3 +17,6 @@ _Kontaktide all on kasutatud google maps API-t_
 * **2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)**
 * **2.8 Mitmekeelne kasutajaliides**
 _keele valik salvestatakse küpsisesse, sõned erinevates keeltes asuvad XML-s_
+
+###Kehtivuse erind
+Lubame 1 valideerimise vea, seotud facebook nupu ja onlogin atribuudiga. Tegemist on üldlevinud probleemiga.
