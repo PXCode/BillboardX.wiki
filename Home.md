@@ -1,4 +1,7 @@
 ## Tere tulemast BillboardX viki lehele!
+
+### Kokku punkte: 44,6 punkti  
+
 ### Projektiplaan
 [Projektiplaan](https://github.com/PXCode/BillboardX/wiki/Projektiplaan)
 ### Etapp 1 (4 punkti)
