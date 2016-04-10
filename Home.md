@@ -9,4 +9,6 @@
 ### Etapp 2 (36,1 punkti)
 [Etapp 2](https://github.com/PXCode/BillboardX/wiki/Etapp-2)  
 ### Etapp 3  
-[Etapp 3](https://github.com/PXCode/BillboardX/wiki/Etapp-3)
+[Etapp 3](https://github.com/PXCode/BillboardX/wiki/Etapp-3)  
+### Etapp 4  
+[Etapp 4](https://github.com/PXCode/BillboardX/wiki/Etapp-4)
