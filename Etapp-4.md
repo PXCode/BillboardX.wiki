@@ -5,6 +5,7 @@ Kasutatud kontakti alamlehel, kus infoikoonile liikudes ilmub seletav informatsi
 Kui lisada URL: kat[kat_id] = [mitmenda järjehoidjaks]. Näiteks: <br>
 infoorum.cs.ut.ee/index.php?kat2=1&kat3=2 
 * **2.2 Pangalingi kasutamine**  
+* **2.2 Andmete surumine (push)** AJAX-ga kontrollitakse iga natukese aja tagant kas kategooria värskeim post ikka on värskeim, kui ei siis laetakse kategooria ette värskeim post.
 Pangalingi kasutamine annetuse alamlehel.
 * **2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust**  
   
