@@ -4,4 +4,7 @@ Kasutatud kontakti alamlehel, kus infoikoonile liikudes ilmub seletav informatsi
 * **1.7 Ajax viited (bookmarks)** 
 * **2.2 Pangalingi kasutamine**  
 Pangalingi kasutamine annetuse alamlehel.
-* **2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust** 
+* **2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust**  
+  
+  
+Lisaks oleme kõrvalt tegelenud ka uue kujunduse loomise (vaikselt oleme üle minemas Bootstrap'i lahendustele) ning uute funktsionaalsuste lisamisega (nt kommenteerimine), mida mingil kujul tahaksime esitleda juba järgmisel etapil. 
