@@ -2,6 +2,6 @@
 * **1.6 Interaktiivne ehk rakendusesisene abiinfo**  
 Kasutatud kontakti alamlehel, kus infoikoonile liikudes ilmub seletav informatsioon kontakti vormi kohta. Tulevikus plaanime selliseid infosildikesi kasutada ka mujal.  
 * **1.7 Ajax viited (bookmarks)** 
-* **2.2 Pangalingi kasutamine** 
+* **2.2 Pangalingi kasutamine**  
 Pangalingi kasutamine annetuse alamlehel.
 * **2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust** 
