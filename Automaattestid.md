@@ -1,6 +1,6 @@
 # Automaattestid
 
-Kasutasime Selenium IDE (Firefox plugin), et koostada 4 testi.
+Kasutasime Selenium IDE (Firefox plugin), et koostada 4 testi. Testid on salvestatud kaustas testid.
 
 ## Test nr 1: Vaata postitust
 Anonüümne lehe külastaja vaatab postitust.
