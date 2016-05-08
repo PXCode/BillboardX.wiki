@@ -5,7 +5,9 @@ Esialgne skoor: 65/100<br>
 Sammud:<br>
 * Peale jquery cdn aadressi korda tegemist: 67/100<br>
 * Peale javascripti asünkroonse laadimise lisamist: 69/100<br>
-* Peale Viewport konfigureerimist: 99/100<br>
+* Viewport konfigureerimine
+Võimaldab korrektselt renderdada kõikidel seadmetel.<br>
+Peale Viewport konfigureerimist: 99/100<br>
 
   
 **Kiirus**<br>
