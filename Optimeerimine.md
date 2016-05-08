@@ -8,8 +8,8 @@ Peale javascripti asünkroonse laadimise lisamist: 69/100
   
 Kiirus<br>
 Esialgne skoor: 84/100<br>
-    
+Sammud:<br>
+  
 (Töölaud)<br>
 Esialgne skoor: 90/100<br>
-  
 Sammud:<br>
