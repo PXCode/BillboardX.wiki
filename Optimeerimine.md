@@ -6,7 +6,7 @@ Sammud:<br>
 Peale jquery cdn aadressi korda tegemist: 67/100<br>
 Peale javascripti asünkroonse laadimise lisamist: 69/100
   
-Kiirus<br>  
+Kiirus<br>
 Esialgne skoor: 84/100<br>
     
 (Töölaud)<br>
