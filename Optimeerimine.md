@@ -1,4 +1,4 @@
-# Optimeerimine google PageSpeed-ga:<br>
+### Optimeerimine google PageSpeed-ga:<br>
 Sammud:<br>
 (Mobiilne)<br>
 Esialgne skoor: 65/100<br>
