@@ -21,3 +21,5 @@ Ikooni laadimiseks 245.11 ms.
 script.js laadimiseks keskmiselt 129.56 ms.
 
 ![Detailne laadimiskiiruste tabel](https://github.com/PXCode/BillboardX/blob/master/testid/j%C3%B5udlustestid/StressTest2.PNG)
+
+[Link detailsele raportile.](https://github.com/PXCode/BillboardX/blob/master/testid/j%C3%B5udlustestid/raport.csv)
