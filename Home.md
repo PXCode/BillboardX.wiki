@@ -14,4 +14,6 @@
 [Etapp 4](https://github.com/PXCode/BillboardX/wiki/Etapp-4)
 ### Etapp 6  
 [Etapp 6](https://github.com/PXCode/BillboardX/wiki/Etapp-6)
+### Etapp 7  
+[Etapp 7](https://github.com/PXCode/BillboardX/wiki/Etapp-7)  
 
